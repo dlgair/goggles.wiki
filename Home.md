@@ -1,1 +1,3 @@
-Welcome to the goggles wiki!
+# Welcome to the goggles wiki!
+
+A github repository to be used as a website...
